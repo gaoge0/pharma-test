@@ -1,7 +1,161 @@
 {
-  "lastUpdated": "2026-11-29T10:34:46.777Z",
-  "count": 6587,
+  "lastUpdated": "2026-11-29T21:48:02.308Z",
+  "count": 6601,
   "items": [
+    {
+      "id": "industry:Pharma lobbyists’ job: Convince Trump and the Democrats not to make a deal:1795978800000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Pharma lobbyists’ job: Convince Trump and the Democrats not to make a deal",
+      "source": "Politico",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMmF3RWNDbmNaeFpVeXpRNkZEdTJvUEZpVE1RNmVEUURrMXpzdHRZX041RHNwVG52WG5NQTJFNWplNlJLcGliQzVFbHU5c0M3Y09GSW9RT29mNkJOSmt1Z1Q3Vk55QS1lYXB4U1NYUmdxTkt3MndrSHEyLU5TcWZJdTZIemFlQ1RtLXVpbldqckRNbjJfSGJISWtGVHpNZGRGZU15NTVHSFY?oc=5",
+      "summary": "Pharma lobbyists’ job: Convince Trump and the Democrats not to make a deal &nbsp;&nbsp; Politico",
+      "pubDate": "2026-11-29T19:00:00.000Z",
+      "collectedAt": "2026-11-29T21:48:02.308Z"
+    },
+    {
+      "id": "regulatory:FDA Updates GDUFA Drug Review Metrics 2026:1795975432000",
+      "category": "regulatory",
+      "categoryLabel": "监管与审批",
+      "title": "FDA Updates GDUFA Drug Review Metrics 2026",
+      "source": "CASRAI",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTXhFNG9pUjFtZkpwcXNhYm9sZU56T3dBNXVab3UyaDNtbkhYejdvOEswdDVvV0hsaThteXd3U3NvWVVhTXlyMmpVejg0U2NCcFBIV2RWaE5OLVE3WjhseHpJenJmT0NkVk5wMjFTUkg0a3k0dVl2blM1UGtBSy0tOXhZSHp4aUJSUy1telk3cTYzTGlMc3hBYzJWRnVfQk1KY25YMnZ6TllIVDdm?oc=5",
+      "summary": "FDA Updates GDUFA Drug Review Metrics 2026 &nbsp;&nbsp; CASRAI",
+      "pubDate": "2026-11-29T18:03:52.000Z",
+      "collectedAt": "2026-11-29T21:48:02.308Z"
+    },
+    {
+      "id": "industry:2 Pharmaceutical ETFs Rose Up to 24.62% Over the Past Year, and One Has Gained 75.8% Over Five:1795973006000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "2 Pharmaceutical ETFs Rose Up to 24.62% Over the Past Year, and One Has Gained 75.8% Over Five",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNE1XV0tsOWlWMndFZDlPVEhwV2NwYy1Da2V4WVJWZ1lDYlg5dzAzVE5XdXg1WENWcndreFZCZVduUDFZZW1EZVdmTHdvdkU3MlhMYzZMekN5R0VhWVBEeHNrUUlNdzVGcl9lczlXRmV6Q1Z1WUE2N3VncjBhSm5LZ0t0djZfZEFqRzNrUnVRTUMyYVda?oc=5",
+      "summary": "2 Pharmaceutical ETFs Rose Up to 24.62% Over the Past Year, and One Has Gained 75.8% Over Five &nbsp;&nbsp; Yahoo Finance",
+      "pubDate": "2026-11-29T17:23:26.000Z",
+      "collectedAt": "2026-11-29T21:48:02.308Z"
+    },
+    {
+      "id": "industry:Experts Advise Patience, Highlight Robotics and Biotech:1795966884000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Experts Advise Patience, Highlight Robotics and Biotech",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0QxNUJHQnJ5MVNrcWI4cC1pd3dhNUV4Um5BZE5PTmN0ZDQxV083OEx1Y2tyYXJHR3JPZi1Jb2xZYzhaeVYwU3hJU0ZqbzVVYWYzVHBnQ0M5ZmIybnppWks3MjlqSXBsYkNFaEhrdFhON19rOHphZzlRbTNENG51azBLc3J3WjJVN3NOSXpR?oc=5",
+      "summary": "Experts Advise Patience, Highlight Robotics and Biotech &nbsp;&nbsp; 조선일보",
+      "pubDate": "2026-11-29T15:41:24.000Z",
+      "collectedAt": "2026-11-29T21:48:02.308Z"
+    },
+    {
+      "id": "industry:Samsung Bioepis selects China’s InnoTar for open innovation program:1795966080000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Samsung Bioepis selects China’s InnoTar for open innovation program",
+      "source": "더파마뉴스",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNkZGZUo0cHpjNzIzUVU5X0VBcUdtV2pESVk5MjNKYk1kWFJJcG9IWS1COXdtcXpBV3YwOEpod3BZWkRiaDdMWF82MDE2NlhUQk9iZWZqQWx0M2E0VDFiVllHNTJpZXN3UFpKLWhBa1JHUl91SktJSnl6ZXdNZnRkbjg5ejhXMExsZ3hkTXBUb2FZZkJWVF9tLTlqeVF4S1JfYVFxdENHYVcwYTUx?oc=5",
+      "summary": "Samsung Bioepis selects China’s InnoTar for open innovation program &nbsp;&nbsp; 더파마뉴스",
+      "pubDate": "2026-11-29T15:28:00.000Z",
+      "collectedAt": "2026-11-29T21:48:02.308Z"
+    },
+    {
+      "id": "industry:Why Ono Pharmaceutical (TSE:4528) Is Back In The Spotlight:1795961439000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Why Ono Pharmaceutical (TSE:4528) Is Back In The Spotlight",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQjl6TUF6QXlrdHVteGkzYnBfdGY2RDh4T3RQN2trVU8xR1ZxWjNYYi1pdWZQVjFqTjRjcll1RW1ISVEzRUVvaVhwYVpEUUNUel83SjJuUmF3V2tfcWJnbGJWOEpWQlh2ejRqNm1pekRWV3FuSlkyRFVONWtxZmpKWW10ZUpSX2lHOG5JdXVrTW5WUDZnel80?oc=5",
+      "summary": "Why Ono Pharmaceutical (TSE:4528) Is Back In The Spotlight &nbsp;&nbsp; Yahoo Finance",
+      "pubDate": "2026-11-29T14:10:39.000Z",
+      "collectedAt": "2026-11-29T21:48:02.308Z"
+    },
+    {
+      "id": "industry:Pharma-Bio Serv, Inc. Releases Q2 2024 10-Q Report Highlighting Financial and Operational Challenges:1795953993000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Pharma-Bio Serv, Inc. Releases Q2 2024 10-Q Report Highlighting Financial and Operational Challenges",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeTFhVHBsZkRZU3VQRmttZi1hV3Q3bFRrbkR4dENONzBueW5yN05BbmtCR3FzU0lTakIyREt1YVY1WENxenVfczF4Z1JnQmVPVXJKYVlublIzdy1FZEJudW9LLUhKT0c2WkFFN1ZlUHJsUFY0YnRXRG1nUTA3MS0ydWVpaTExV3Rweko1ZFFvdmJZYXlEVF91UjZxV25naGluYUdQa0xMOEpRTW1zNHVDd2wwZEs3Ul9IWk1zczRMOFQ1QXpDY2lVUE0xZU9FQUxBbjNUakZGQXBIQWVUS1BIaTh3NGZKNXNzSFhNT3k2cGZHZw?oc=5",
+      "summary": "Pharma-Bio Serv, Inc. Releases Q2 2024 10-Q Report Highlighting Financial and Operational Challenges &nbsp;&nbsp; TradingView",
+      "pubDate": "2026-11-29T12:06:33.000Z",
+      "collectedAt": "2026-11-29T21:48:02.308Z"
+    },
+    {
+      "id": "industry:Why Research and Markets’ $444B pharma outsourcing forecast is higher than rivals:1795952640000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Why Research and Markets’ $444B pharma outsourcing forecast is higher than rivals",
+      "source": "MarketScale",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGRHREY4d0ZxTHRqWW9QcVBCdEFaZjZDMHhjWllnbjJzUGRCbEF5TDlzb0NFbS1fdVVremxjWVJVZzdoZDAtM05PVS16aXl4V0dQOFo1ZHFPTmdkZXpZTmR1WGFMVnpZYzJTbzhvTENnandOaWktblplTWlsLU5ZLUJzei1uNlFKU2hJMW5HaTRHUTNCOWQtUk9fQTJvdUg1UC1sSnRlQ29lQWIxT0tESHhnTnRzc3dnMUZ0UmFSOEZNa1FFcFJ3?oc=5",
+      "summary": "Why Research and Markets’ $444B pharma outsourcing forecast is higher than rivals &nbsp;&nbsp; MarketScale",
+      "pubDate": "2026-11-29T11:44:00.000Z",
+      "collectedAt": "2026-11-29T21:48:02.308Z"
+    },
+    {
+      "id": "industry:The week in pharma: action reaction and insight – week to November 27 2026:1795952334000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "The week in pharma: action reaction and insight – week to November 27 2026",
+      "source": "The Pharma Letter",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUIyOFI0XzhNdVlMdEd0T2VJT0FhcC1GNDFCWkk3ZXd2YllxMms3U29femxUTWcxUk5qVU9tdjUxbHVuMmtoUXhQNjAzVU0tT1FQaUcwcm1KdDRHNnFwNnZrOVhOdENhcjE4Ym5Fa3JSa0xMVFg3bldVOFhoZ0t6cUNDT2drLTFZTVVYUjFkQmxQeXQtNGpzYnBfaExrdjlwaGJfSU5Uc2ozVUIzdm1xcEpqQ3RIOHM?oc=5",
+      "summary": "The week in pharma: action reaction and insight – week to November 27 2026 &nbsp;&nbsp; The Pharma Letter",
+      "pubDate": "2026-11-29T11:38:54.000Z",
+      "collectedAt": "2026-11-29T21:48:02.308Z"
+    },
+    {
+      "id": "industry:Morocco has turned Rif cannabis into medicine. Israel could help take it further:1795951513000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Morocco has turned Rif cannabis into medicine. Israel could help take it further",
+      "source": "Ynetnews",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXcTR0Mmhac3BlYzg0elk1TWM3b0ZValJEXzk0Q1dSV1FmUHpfUE5uTzZEMlVXaFlsemR4VjJoUk9jNE96YmI2dl9wWnNhQkRaU2VnZVRMdTFzWVpsaWFpemxBMHBmY3I2N1Fjb29n?oc=5",
+      "summary": "Morocco has turned Rif cannabis into medicine. Israel could help take it further &nbsp;&nbsp; Ynetnews",
+      "pubDate": "2026-11-29T11:25:13.000Z",
+      "collectedAt": "2026-11-29T21:48:02.308Z"
+    },
+    {
+      "id": "industry:Biology Is Outsmarting Investors Betting Billions on AI Drugs:1795948200000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXNBY0I5cDJoTFV5dFZjMmw5cUswRUtuOElKS1JOTEQzR3hKcThFZ2Z5VTc3UHhDTm1ta0xidE9fNVFROENUTVJoQmM5WmxFdkUxd0d5SE9IaEZ6cmlRelNyTmtocVkzS3BWYWdLdFpEZ0Y1bDZiMlNvYVlWNFhaUlQ0WHFzRU9WbktZRGw0MU12NU9ua0FqVklraGlCSzUtVzgtemdn?oc=5",
+      "summary": "Biology Is Outsmarting Investors Betting Billions on AI Drugs &nbsp;&nbsp; WSJ",
+      "pubDate": "2026-11-29T10:30:00.000Z",
+      "collectedAt": "2026-11-29T21:48:02.308Z"
+    },
+    {
+      "id": "manufacturing:McKesson Canada Opens New Distribution Centre to Strengthen Québec's Pharmaceutical Supply Chain:1795808100000",
+      "category": "manufacturing",
+      "categoryLabel": "制造与供应链",
+      "title": "McKesson Canada Opens New Distribution Centre to Strengthen Québec's Pharmaceutical Supply Chain",
+      "source": "PR Newswire Canada",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZkp6OERoX3ZoWUhwWjVRVFlVVnJLOC12cTMxZTE4SEF3cVhTY2djemJtT2ZQLTdzMVFpWFFXU0UtbGFkVTJhUWtaQ3FTakg4cENEcXlmUXB0WHc2MEkyc2lvT3hvcUd5WEgzX0piUUZOdWVVaF9mMlRiLTNUczJHTmUxNzZ1a1U0VTJUcWhybnk0RnJ3VzVZelltNGJPZzVrVGdLZm5lTUVNRlNvVjVXZ3dPZ0lyQ05tQTF0UG90YXNUakkwUUdPY0VkR2NzV003Yk96ajBTUU5JMk4tS1dLSTVDUQ?oc=5",
+      "summary": "McKesson Canada Opens New Distribution Centre to Strengthen Québec's Pharmaceutical Supply Chain &nbsp;&nbsp; PR Newswire Canada",
+      "pubDate": "2026-11-27T19:35:00.000Z",
+      "collectedAt": "2026-11-29T21:48:02.308Z"
+    },
+    {
+      "id": "manufacturing:Guilford County commissioners approve incentive package for new pharmaceutical manufacturing facility:1795580160000",
+      "category": "manufacturing",
+      "categoryLabel": "制造与供应链",
+      "title": "Guilford County commissioners approve incentive package for new pharmaceutical manufacturing facility",
+      "source": "wfmynews2.com",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZkVIbjJkeTV0X1U4OVNBRDNuZ0NIdjROQ2hoMGpCbmFBcnlrMnMwWGpyNjZUVkVrZWpfWHJJc2FSZ1BhU2RFSS1Jc3dBem1uSGprQmxjTDZJczBJdkM0RDljeGFVbFlnQTY4Q2FFczFtNGlVOWh3X2JzOFVxOEhRVEF2M2d3VG9yRDRiM0Y5b2QySlNSSlZzdWR6VUlfZHRMcUFmRHZUV2pjc0NCMmdScFhSamRIUTB6NVBWY20tYmZsZXB0NUdfNkVucDVxUlBIaWZ4eDJNZWVfXzBPdlRyVklmSFlaUkk5bmpxVXRBeGNJa2VLaFpQUEdlbURDQkxjdDU0U3g5bVBoalZYQVVpWFdn?oc=5",
+      "summary": "Guilford County commissioners approve incentive package for new pharmaceutical manufacturing facility &nbsp;&nbsp; wfmynews2.com",
+      "pubDate": "2026-11-25T04:16:00.000Z",
+      "collectedAt": "2026-11-29T21:48:02.308Z"
+    },
+    {
+      "id": "company-disclosure:九州通医药集团股份有限公司关于为子公司提供担保的进展公告:1794988800000",
+      "category": "company-disclosure",
+      "categoryLabel": "上市公司与年报",
+      "title": "九州通医药集团股份有限公司关于为子公司提供担保的进展公告",
+      "source": "上海证券交易所",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNalkxRjRFT3pYeVBKNjc5MkhQUE56ZzktRUc1a0ZJWmdwVEhTaG5OQ1hhUWZrTnRpLTdYd0FScjQ0SDBzSHFPUG9ubVBFQXE5akxlM1Q1U1F5cUdTOG1MZVM5WDE1QlRkUWVBUm91VmR4ZHNncXg0eFN0SmJ1bExCakxYcm9COGY1TlFrc2RUZkEyai00c1ZMMUZtNDhLcDRjV3ozTjRUeFpnOUQ0T256cjZtYl9QZzQ3OW5SR1lwSkc?oc=5",
+      "summary": "九州通医药集团股份有限公司关于为子公司提供担保的进展公告 &nbsp;&nbsp; 上海证券交易所",
+      "pubDate": "2026-11-18T08:00:00.000Z",
+      "collectedAt": "2026-11-29T21:48:02.308Z"
+    },
     {
       "id": "industry:hVIVO And 2 Other British Biotech Stocks To Own:1795932540000",
       "category": "industry",
