@@ -1,7 +1,62 @@
 {
-  "lastUpdated": "2026-12-19T08:00:52.167Z",
-  "count": 7456,
+  "lastUpdated": "2026-12-19T14:16:39.445Z",
+  "count": 7461,
   "items": [
+    {
+      "id": "industry:Sanofi to buy US biopharma group Insmed for $41 bn in cash:1797680162000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Sanofi to buy US biopharma group Insmed for $41 bn in cash",
+      "source": "AFP.com",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50VHkwbXIzbFV1VWcxYVp5RTZscTJ2ZmViLU5WR2xBa1ZjXzExa2xVOTVLcVo1RUJ1N1pKZVZxMnQ5T0lOWmZ2eC1mcw?oc=5",
+      "summary": "Sanofi to buy US biopharma group Insmed for $41 bn in cash &nbsp;&nbsp; AFP.com",
+      "pubDate": "2026-12-19T11:36:02.000Z",
+      "collectedAt": "2026-12-19T14:16:39.445Z"
+    },
+    {
+      "id": "industry:RI's next big industry is already here. We need to embrace it | Opinion:1797678060000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "RI's next big industry is already here. We need to embrace it | Opinion",
+      "source": "The Providence Journal",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZW5hNFF0V3BuTW9Ba3FVdE1KTE9iQUdZTVlRWHk2VjhUOWNmVjBkVjl0SXRYNlJYSVpQbkhkZDFwWTFDV2NlQ2EwdjNqTV84RGdOWkoxLXhydlZfRjlaTVBTUE1idTNMaklQak9YcnlUTHZYMzR0a1pCeVdsMDJNdndwSWRzSHFsMk04aThSaVFCYkpZWkhZdkJSRTNxMTliMlVnMU1KMDZMNE9RSEl3bmdpa3hJVWxEclhFeGxtZU1MT1lfc2l3ZUg3VDI1RGEzSGZ2NjdHdVItUWV4eFdIWFJyUWh3eWI2Qmc?oc=5",
+      "summary": "RI's next big industry is already here. We need to embrace it | Opinion &nbsp;&nbsp; The Providence Journal",
+      "pubDate": "2026-12-19T11:01:00.000Z",
+      "collectedAt": "2026-12-19T14:16:39.445Z"
+    },
+    {
+      "id": "industry:Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more:1797678000000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more",
+      "source": "Endpoints News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5",
+      "summary": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more &nbsp;&nbsp; Endpoints News",
+      "pubDate": "2026-12-19T11:00:00.000Z",
+      "collectedAt": "2026-12-19T14:16:39.445Z"
+    },
+    {
+      "id": "manufacturing:Pharmaceutical manufacturing in Washington U.S. Congress:1797635025000",
+      "category": "manufacturing",
+      "categoryLabel": "制造与供应链",
+      "title": "Pharmaceutical manufacturing in Washington U.S. Congress",
+      "source": "OpenSecrets",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdERQN0tWVzA3QVJGM3VsSFotRkRzbjhaYk16SG5CMU51b1hhMnlNNUQ1XzNiUXBtZG91TGxxblZCUzRtQWdad0hka19qTGhyTEJiVHRwbU1JVzNQUHJsR3duRER4bDFMVTlMOHduQlMzUGloNmpjRHNWQjNqMUVqNzVXOEVzNlJOQUhNSGl4STk1alAtdFhNZkI5TWlscVZUei1HSUJTV21OY09PQzFtXw?oc=5",
+      "summary": "Pharmaceutical manufacturing in Washington U.S. Congress &nbsp;&nbsp; OpenSecrets",
+      "pubDate": "2026-12-18T23:03:45.000Z",
+      "collectedAt": "2026-12-19T14:16:39.445Z"
+    },
+    {
+      "id": "science:Capricor sheds CEO, 45% of workforce in wake of 2nd DMD cell therapy snub:1797325971000",
+      "category": "science",
+      "categoryLabel": "前沿研发",
+      "title": "Capricor sheds CEO, 45% of workforce in wake of 2nd DMD cell therapy snub",
+      "source": "Fierce Biotech",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLUppZU1RRHM4ZWRfY3pBVDFXc04wTTl1S1Y2d0xwMDhQUjV0LWc5N0JmNWdRbHVtX0xQUTVyUGExVlQ3MDVWVWtpYnhmZ0hudTF2QjJmM01JeGpUVFJqYjhWVkplc3hERDZ6bWNUeDRMVmJQd1RGaDkwX1ZPcU4yenRxbE5lb2pEbm0wREdvTVVfaGUzSEp2R3dzckNrRGhHQkE?oc=5",
+      "summary": "Capricor sheds CEO, 45% of workforce in wake of 2nd DMD cell therapy snub &nbsp;&nbsp; Fierce Biotech",
+      "pubDate": "2026-12-15T09:12:51.000Z",
+      "collectedAt": "2026-12-19T14:16:39.445Z"
+    },
     {
       "id": "industry:Pharmaceutical and Biotechnology Markets in 2026: Biotech Forecast to Grow at Twice the Pace of Pharma, Reaching USD 5,666.02 Billion by 2035:1797649200000",
       "category": "industry",
