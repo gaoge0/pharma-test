@@ -1,7 +1,117 @@
 {
-  "lastUpdated": "2026-12-18T23:44:37.099Z",
-  "count": 7446,
+  "lastUpdated": "2026-12-19T08:00:52.167Z",
+  "count": 7456,
   "items": [
+    {
+      "id": "industry:Pharmaceutical and Biotechnology Markets in 2026: Biotech Forecast to Grow at Twice the Pace of Pharma, Reaching USD 5,666.02 Billion by 2035:1797649200000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Pharmaceutical and Biotechnology Markets in 2026: Biotech Forecast to Grow at Twice the Pace of Pharma, Reaching USD 5,666.02 Billion by 2035",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjBEYkF2S1BWc1BJVnd5MDdtdGt2dDMzaUZOb1ZrZHdMWVNXaG9zSVo4dUkzMWJxSlFYdE9TMmN6ck0tOV9SUnFXX1liYkY5dmkxeERiNDNkVFN6aHBFOE1Qa20wMWFnWi1hU0xJaU9JVWptLWdCNmhDMGZWdHBzRlBBRDFLVWRpZ0RwS2pHUXM3c0h5Wk5BcUYzOTB0QlR5b05JNXN0NXZjNUtYVFBv?oc=5",
+      "summary": "Pharmaceutical and Biotechnology Markets in 2026: Biotech Forecast to Grow at Twice the Pace of Pharma, Reaching USD 5,666.02 Billion by 2035 &nbsp;&nbsp; Yahoo Finance",
+      "pubDate": "2026-12-19T03:00:00.000Z",
+      "collectedAt": "2026-12-19T08:00:52.167Z"
+    },
+    {
+      "id": "china-policy:2026年前三季度分娩镇痛医保基金支出超11亿元:1797646860000",
+      "category": "china-policy",
+      "categoryLabel": "中国政策与审批",
+      "title": "2026年前三季度分娩镇痛医保基金支出超11亿元",
+      "source": "北京市人民政府门户网站",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zQ3ZLTjA0blZUNVBSZl9SNzV3Tm1Yd3ktU1F2dWduNUJWbjFIRmd4bWFuNHdYaDFZTGhXX3M2WHRQSjVnWUNNRDl1SG5uZGh0T2VrQmhPRkJOWmpGbXItb3QxWHJhVXJ0bWdZX191VndCR3E0d2FF?oc=5",
+      "summary": "2026年前三季度分娩镇痛医保基金支出超11亿元 &nbsp;&nbsp; 北京市人民政府门户网站",
+      "pubDate": "2026-12-19T02:21:00.000Z",
+      "collectedAt": "2026-12-19T08:00:52.167Z"
+    },
+    {
+      "id": "wechat:- 微信公众平台:1797639494000",
+      "category": "wechat",
+      "categoryLabel": "微信公众号线索",
+      "title": "- 微信公众平台",
+      "source": "微信公众平台",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vOEM5U2N4ZUZvWTFVWlZoUTJnODgzM0VSOWgyeDRPWktMbmJ2VGZOTUE3eUljVDZTSzRHWTRjcm91TlpUeFlkQk9zMU9rZEwtbVJ6eVlaa3RwbnVVYVE?oc=5",
+      "summary": "&nbsp;&nbsp; 微信公众平台",
+      "pubDate": "2026-12-19T00:18:14.000Z",
+      "collectedAt": "2026-12-19T08:00:52.167Z"
+    },
+    {
+      "id": "industry:The Unfinished Work of Securing America’s Biotech Future | Blogs | Dec 18, 2026:1797639165000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "The Unfinished Work of Securing America’s Biotech Future | Blogs | Dec 18, 2026",
+      "source": "Information Technology and Innovation Foundation",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTm12OXNXVXMwQzlEOE1zc1RSYWlnVlJpSjBENWFNdVFabFU1VFBIY0JEcE8yZ0ZCUklBSXUtckI0RWQ3UDRwMS1Sc2J6alVHSGl6OWlGbjJ3S0JXak9FVHQxcHNVbDYwck1SYkdQYlNTM0hfQkVYVWVOb0lWMFozVXN5NzF5U1drbjNPLWppWWtmYTJrSEQ2UmVaREhwQQ?oc=5",
+      "summary": "The Unfinished Work of Securing America’s Biotech Future | Blogs | Dec 18, 2026 &nbsp;&nbsp; Information Technology and Innovation Foundation",
+      "pubDate": "2026-12-19T00:12:45.000Z",
+      "collectedAt": "2026-12-19T08:00:52.167Z"
+    },
+    {
+      "id": "industry:Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO:1797638191000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlBab1ZRV21Xdk9rLVRGbFNtUDJ5dTBsNlJkWXUyM0pGZmV2aWVuaURvbzFoVHE0LVppNkRIQmk0Z0wxT1duS2Z0aFNjdnVNb1V4d25RcTZ3WkNkVlItUmVBT0ZHMmFlU0hUZWRJdURRWTQwbWowOXBqTDZIX2w2WjI3WE80OExpeEU3YUtwU3QzY1ZxeHVVTDhwSXJxNGs5T3VDUkxpMm5oWHZpWm5paw?oc=5",
+      "summary": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO &nbsp;&nbsp; Bloomberg",
+      "pubDate": "2026-12-18T23:56:31.000Z",
+      "collectedAt": "2026-12-19T08:00:52.167Z"
+    },
+    {
+      "id": "industry:Pharma.AI Q4 2026 Release Recap: Advancing toward pharmaceutical superintelligence through specialized models, agentic orchestration, and open longevity science:1797633774000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Pharma.AI Q4 2026 Release Recap: Advancing toward pharmaceutical superintelligence through specialized models, agentic orchestration, and open longevity science",
+      "source": "EurekAlert!",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXTVhHbG94VUFyV2d3Rl9SLUVHb3czVlBGMkJkaWtGTTN6Mlo1eE1IQWJFNTUxbmNZc19YNnoxWGxkekpqdDAweWlxM09xMzV5NFRKWUJpMGdfRXFw?oc=5",
+      "summary": "Pharma.AI Q4 2026 Release Recap: Advancing toward pharmaceutical superintelligence through specialized models, agentic orchestration, and open longevity science &nbsp;&nbsp; EurekAlert!",
+      "pubDate": "2026-12-18T22:42:54.000Z",
+      "collectedAt": "2026-12-19T08:00:52.167Z"
+    },
+    {
+      "id": "regulatory:FDA approves Novo Nordisk's next-generation combination GLP-1, amylin weight loss drug:1797627605000",
+      "category": "regulatory",
+      "categoryLabel": "监管与审批",
+      "title": "FDA approves Novo Nordisk's next-generation combination GLP-1, amylin weight loss drug",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSjRxUG5YOFM4MW5UYnpydHEzMFJQQUp1UnJFQkJISjdSR3RMMExUNjRtZDlRb1BSY2p2TENXakkyRE9mbXF3U1p1a25zN0JHS0tRNTNQNWhNeVhCMGlUUjE4Nk4zU0FVYjNpSkxkMlAwek41anJpdWwyN25TblFZLXJwYmN6ZW55TGYzNFQzYzNISWFJX2YzdnZOcmc1Ym9TYjU00gGoAUFVX3lxTE1LSWRlOWRJeGdTVHlLMm5BY25NTURMVDk3b2NRc1cxOURRSE11MkhoT2F0X3FQRU8xM3lMX0p3bXFwSkNBaDRBXzhFbGxGTFdhLV9jbHRnMk90Q2FxWG50bXU0eUE1RWlXVlYydzNfbGdxeXFVNW96SmhpcW1vZ09pdWVFdVBIa01qb3NXUHVLU1gtMjB1YlZFelNMYjJZY2tXcW9SZV82QQ?oc=5",
+      "summary": "FDA approves Novo Nordisk's next-generation combination GLP-1, amylin weight loss drug &nbsp;&nbsp; ABC News - Breaking News, Latest News and Videos",
+      "pubDate": "2026-12-18T21:00:05.000Z",
+      "collectedAt": "2026-12-19T08:00:52.167Z"
+    },
+    {
+      "id": "regulatory:FDA Approves New Weight Loss Drug With an Added Ingredient:1797618603000",
+      "category": "regulatory",
+      "categoryLabel": "监管与审批",
+      "title": "FDA Approves New Weight Loss Drug With an Added Ingredient",
+      "source": "Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWZ0U2MweUlBaDk3ejBhd25zZlM1MVBUaHZFUVAyekVndTJhVjlYZFR2aG82dnlYSzRjRE1LcTZFSkpmbTNJck1LZTBpck12LVU0OVREbFVYbTV5Yk53Y29nQVp0ejhtT3ZuTEM3VHQ0dWhfY3BNdlB6enVmc2pfMEFwTVFhZHdqQS1PcTFUOWE5eE1kZ0NpcGQ2bEx6VWxEYmw4MkhRalFpdjdBQzVF?oc=5",
+      "summary": "FDA Approves New Weight Loss Drug With an Added Ingredient &nbsp;&nbsp; Gizmodo",
+      "pubDate": "2026-12-18T18:30:03.000Z",
+      "collectedAt": "2026-12-19T08:00:52.167Z"
+    },
+    {
+      "id": "deals:Pharmalittle: We're reading about a GSK data licensing deal, the FDA user fee system, and more:1797432135000",
+      "category": "deals",
+      "categoryLabel": "授权与交易",
+      "title": "Pharmalittle: We're reading about a GSK data licensing deal, the FDA user fee system, and more",
+      "source": "STAT",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZm9fSlh1di1HVlNjV3pmWGtJb2tDbGowejVoQ2dnMEdNUkw1N2ZBTjFEbW94bFljdEtENGlmV25FZXhNVmRibTVYd3pERkVYMVBEMDdndUhDSVN3S1VLYVZNbHdYV2lwOUVSVHp2NVNlWnNJTmEybjRuM2dNSUNmUnozQV8xdFdyU0dnWlpYQkJUdGda?oc=5",
+      "summary": "Pharmalittle: We're reading about a GSK data licensing deal, the FDA user fee system, and more &nbsp;&nbsp; STAT",
+      "pubDate": "2026-12-16T14:42:15.000Z",
+      "collectedAt": "2026-12-19T08:00:52.167Z"
+    },
+    {
+      "id": "company-disclosure:江苏森萱医药股份有限公司2026 年第二次临时股东会决议公告:1796371200000",
+      "category": "company-disclosure",
+      "categoryLabel": "上市公司与年报",
+      "title": "江苏森萱医药股份有限公司2026 年第二次临时股东会决议公告",
+      "source": "巨潮资讯",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yTkNkU25Wck9SWEw5UmRldU1CSlppTk9IMElUMkxZTzBZd3dwNDc0UTdtSnZJd1dWbWlhT3A0cjZOUTNYNFRJb3dWR0dRMDVINmx0cDQyT1RtVE9Ranp6UldUUW5kR2JpUWh6SGs0UW9Bdw?oc=5",
+      "summary": "江苏森萱医药股份有限公司2026 年第二次临时股东会决议公告 &nbsp;&nbsp; 巨潮资讯",
+      "pubDate": "2026-12-04T08:00:00.000Z",
+      "collectedAt": "2026-12-19T08:00:52.167Z"
+    },
     {
       "id": "industry:A $10 Billion Biotech Startup Claimed to Revive Dire Wolves. A New Investigation Casts Doubt:1797633800000",
       "category": "industry",
