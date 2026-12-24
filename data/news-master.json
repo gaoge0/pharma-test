@@ -1,7 +1,161 @@
 {
-  "lastUpdated": "2026-12-24T00:28:05.247Z",
-  "count": 7642,
+  "lastUpdated": "2026-12-24T08:57:16.611Z",
+  "count": 7656,
   "items": [
+    {
+      "id": "industry:Biotech Stocks Facing FDA Decision In January 2027:1798100700000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Biotech Stocks Facing FDA Decision In January 2027",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOE9KMHU4VEh4ZzBwWFNPV2tlQWtHeTBvVUU3dWFWSTIzT2ZyUlF2UVUtWDhZbHRYdFRtdkV6OFMwRnhRZ1hSeUZpWmN4elBWOWpSN09rSzl4SkNnZGdtdGFrcHhaNkJObTJTbnlvN0NLcW52Ui1CdmxIelNaYjQxbDVDVHlaUQ?oc=5",
+      "summary": "Biotech Stocks Facing FDA Decision In January 2027 &nbsp;&nbsp; Nasdaq",
+      "pubDate": "2026-12-24T08:25:00.000Z",
+      "collectedAt": "2026-12-24T08:57:16.611Z"
+    },
+    {
+      "id": "industry:UBS names top large-cap pharma and biotech stocks to watch in 2027:1798092110000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "UBS names top large-cap pharma and biotech stocks to watch in 2027",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWdVeDZJRTdGZlZ2RVlMNlE5MjhMNmVQVUFnOFlieGxxT0k3SmdiWU8yRUstNFktSjhMV0hQTWZwQmVQZ0RMOF9mTEJUV3R6bDdpdFlualphamNDd2pIZlNXQjhTNGdQZE1raHg0bTIzSjJiejU4Q1ZWVGZFZlJGc1ZJb3IxYXNjeXRFcXhJUGNXd2FyX0lRbXZGcElpYXNSSXp1UEszTmdlYjVCdUVzVElIX1ROci1iZF8wMlo0OA?oc=5",
+      "summary": "UBS names top large-cap pharma and biotech stocks to watch in 2027 &nbsp;&nbsp; Investing.com",
+      "pubDate": "2026-12-24T06:01:50.000Z",
+      "collectedAt": "2026-12-24T08:57:16.611Z"
+    },
+    {
+      "id": "industry:Daewoong, Chong Kun Dang among 10 newly certified innovative drugmakers; all 15 biotech applicants rejected:1798089445000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Daewoong, Chong Kun Dang among 10 newly certified innovative drugmakers; all 15 biotech applicants rejected",
+      "source": "Korea Biomedical Review",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYdE4yRTZDQXB3czd4Q2FtTVc2aFJORS1qYnVMd3pOUHNSQ183cUJYMHRGSElXV0YwVmtSUWRFX1ZpQ2hnTUlidVF1R2c5QkNuLWxadHNmdTRvcVZDemh5ZU5Id0dRUmJYQnpoLWxn0gFyQVVfeXFMTk9xcWM3VHR2QzdQSkhBQ3lXTWd3N3EtcU1QVG1STkt4dWkxOU5jOXRDSEo3MXlZYkhsZFRXRFlDN1ZKbDRIdG1xQjA2NkE2QVBYWDZzUFhLRFJCTXU5SXFHV2JsWHcwbEpvc0FpRXRYYURn?oc=5",
+      "summary": "Daewoong, Chong Kun Dang among 10 newly certified innovative drugmakers; all 15 biotech applicants rejected &nbsp;&nbsp; Korea Biomedical Review",
+      "pubDate": "2026-12-24T05:17:25.000Z",
+      "collectedAt": "2026-12-24T08:57:16.611Z"
+    },
+    {
+      "id": "industry:BioPharma Credit (LSE:BPCR) Stock Could Be A Bargain At This Price:1798089000000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "BioPharma Credit (LSE:BPCR) Stock Could Be A Bargain At This Price",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ3RVb2h3d0tadVY3cXFrVGl1Z3JxMERLazhHLXRwQWdYWDJybzRZRWRSZkdkSTdyMXJfU2xMaWZQTEJ0TnlDbVdlUEZJSkQ2UDNkajdsN3dxa2VfVmp0SW5NQkx6UW9ZZ1NiN1dkXzU5YXhBeGJwX0FyV0RrRmtJbUVjdjVsM28?oc=5",
+      "summary": "BioPharma Credit (LSE:BPCR) Stock Could Be A Bargain At This Price &nbsp;&nbsp; Yahoo Finance UK",
+      "pubDate": "2026-12-24T05:10:00.000Z",
+      "collectedAt": "2026-12-24T08:57:16.611Z"
+    },
+    {
+      "id": "regulatory:FDA will decide next year whether to approve the first psychedelic medicine for depression:1798059299000",
+      "category": "regulatory",
+      "categoryLabel": "监管与审批",
+      "title": "FDA will decide next year whether to approve the first psychedelic medicine for depression",
+      "source": "PBS",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUTJxdTNQQkM0a2lGM2thWVVDcmh2QW5ocXNodjd4Z2c2a2cxYlJPRHBnV3g2TzJqQmRGczlHZFI0UU5XZDVQRmZYbTFtUHpNSV9Yek1ZSHpPaVJFZWFRaTBTcm1VNXFfN1NFRk5leHJBQ0hUMWxnZjAtdnZqVHp2emxTbmVDZ1lqQ2NuU2dTdUZ6UVJRUllSaUtTdl94dGNjTXRBUEdPYkFRb2ZPOURSaFlrUVMwbC02MndqQWdteUdHcmgz?oc=5",
+      "summary": "FDA will decide next year whether to approve the first psychedelic medicine for depression &nbsp;&nbsp; PBS",
+      "pubDate": "2026-12-23T20:54:59.000Z",
+      "collectedAt": "2026-12-24T08:57:16.611Z"
+    },
+    {
+      "id": "industry:A pharma brand’s narrative is only as strong as the agency team carrying it:1798053026000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "A pharma brand’s narrative is only as strong as the agency team carrying it",
+      "source": "Medical Marketing and Media",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12WG8xTTh0WV9JWGZaUUpZWUxVWC1mazRkS29NMFc2U3JGWk9udEpBTTdJcXlDdW5XTUNiSWFlbVdHbkVYWWRJelB2OVJDcndiWHlBLWRETzhoRk1MaEc0SmctQW1tckphN2hJZ0ZZc0tSX3lsZ3l3U2xB?oc=5",
+      "summary": "A pharma brand’s narrative is only as strong as the agency team carrying it &nbsp;&nbsp; Medical Marketing and Media",
+      "pubDate": "2026-12-23T19:10:26.000Z",
+      "collectedAt": "2026-12-24T08:57:16.611Z"
+    },
+    {
+      "id": "industry:Finance Watch: Mega-Rounds Fuel Biopharma VC Fundraising In December:1798050582000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Finance Watch: Mega-Rounds Fuel Biopharma VC Fundraising In December",
+      "source": "Scrip",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbEgyZ0J4ZUVpTUFkaHNFbWNianhKRUtjbkFlZ1ZhLUxsdmphdF8ySjkwVHpKRkJlN0xUdHlMOF9RSnctLUJXWF9FTUNpdkZxcy1pZFFkaW1RcG5UaXdjWU1qanppYjRZUXduWWlDU3RieEhlcjdZM3B4UjB3ZmJWcnhxWnIwZ3RZNjFTWENzUnhaZ3RyMk9zcXJJdm9PTlUxdzdJamo2Q1NSaEQ0LUZlZTMwcjR0ZnppUHAweGZuZ05pa0c3WXZEd3lZZndTM2VFN1kwbjgzSEdXYklNcU9kZXlSNmdyaC1uQXFiSUd1QjZmekRZZU1v?oc=5",
+      "summary": "Finance Watch: Mega-Rounds Fuel Biopharma VC Fundraising In December &nbsp;&nbsp; Scrip",
+      "pubDate": "2026-12-23T18:29:42.000Z",
+      "collectedAt": "2026-12-24T08:57:16.611Z"
+    },
+    {
+      "id": "regulatory:Compass Psilocybin Drug To Get FDA Priority Review:1798050113000",
+      "category": "regulatory",
+      "categoryLabel": "监管与审批",
+      "title": "Compass Psilocybin Drug To Get FDA Priority Review",
+      "source": "Law360",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORlFQWjNJbVBUV0czdE55YjN2ZHpIR0tfWklPLWNLUk9XbFBfdGQwcTNPcWVVc004SHgtWm5VWkRYa3BaOFotNGtyT1dxRTdvMlBlbGNoVjNTRUxnaW9LWld6X0lpN0FhUDQ0RXhjVXpEc2tlQ3UtY2phNWtOMDlxeTRLdkQyU0tfMHpPdGtIZnk0SWht0gFWQVVfeXFMUFJhVUhxWGNrUE0yaEM2d09HWVBHMlk1NTJYajV2NjRjOW5VUmhvMk1qdE0yeGFQVGxiOVRyZ3hxekdRdm1qMjFhdVpTY2JlT1NvVUJfdFE?oc=5",
+      "summary": "Compass Psilocybin Drug To Get FDA Priority Review &nbsp;&nbsp; Law360",
+      "pubDate": "2026-12-23T18:21:53.000Z",
+      "collectedAt": "2026-12-24T08:57:16.611Z"
+    },
+    {
+      "id": "regulatory:Viatris Wins FDA Approval for Non-Opioid Drug Kladglo for Acute Pain:1798033320000",
+      "category": "regulatory",
+      "categoryLabel": "监管与审批",
+      "title": "Viatris Wins FDA Approval for Non-Opioid Drug Kladglo for Acute Pain",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHFab0NJTHFVU0ZXSVJIQkdrLW8wZWhJRnFVY0JrcEd4cUtNMl9ZZERfQTZjaUtFWXU3SHNNV3ZKd29ZWHBsTjdweG9IbE9tYk56b09TMXZoT09xaW9iWXM0VHZtUTc2SVgtRTdRNFpGclN5cmFCQjJqcWs0SER1eGh5SWJNc1J0ZlJNSVU0cVMzUFd2SG1r?oc=5",
+      "summary": "Viatris Wins FDA Approval for Non-Opioid Drug Kladglo for Acute Pain &nbsp;&nbsp; Nasdaq",
+      "pubDate": "2026-12-23T13:42:00.000Z",
+      "collectedAt": "2026-12-24T08:57:16.611Z"
+    },
+    {
+      "id": "industry:Pfizer taps HitGen in $250M-per-program induced-proximity pact:1798016217000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Pfizer taps HitGen in $250M-per-program induced-proximity pact",
+      "source": "Fierce Biotech",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ0NQU0pZZkdLRElQd2MtUHM2d2ppQnNLa0JZUlVSZEhYNkl4bFhucElzcU1HWk5GbFlDQml5cHAtSExOTTFiMld3dkR3U2lva2ZLWjJzb0FiSmVqWVJhTlcwUlhVaEJkVjltZ21LWkM2Y0MtYlJWLTFlQTFpd00wNmsyV2hmRTRTSk9HSTZFTVhtY1hQd2Nz?oc=5",
+      "summary": "Pfizer taps HitGen in $250M-per-program induced-proximity pact &nbsp;&nbsp; Fierce Biotech",
+      "pubDate": "2026-12-23T08:56:57.000Z",
+      "collectedAt": "2026-12-24T08:57:16.611Z"
+    },
+    {
+      "id": "manufacturing:Pharmaceutical Manufacturer Invests $49M In First New Jersey Facility:1797906578000",
+      "category": "manufacturing",
+      "categoryLabel": "制造与供应链",
+      "title": "Pharmaceutical Manufacturer Invests $49M In First New Jersey Facility",
+      "source": "Business Facilities",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNU2Jtelp6bS1GekxXeDBGb0dtZUY3UXhBbW1OSl9YSXF6SGpBVVlZVnBjV29qZVlvcVhBWmoxNGppM3hVY29FaDQ4YUpPdEwtM3o5a05vMXo0c1VzcFNuNGZhUEZTRWxkYlVGenRzeFpPRDNBaEc1aWVTa1NxQlFxbVVac2xEWHUxLTBsN05oRFZoM0plM1B6VDZtRDRMME5kTDY3WUZqc0JtS3F4enMtbV9PVGYyV2dUMWhVS2dMTHBSRi0tRUlCbVVlRkNVdUcweEw1Ti1pMTZtOG81LURYME5hQVZ6ZDNOb21qNU5Tek5icFk4Y01wWlN0TkhyTUQ3enljeDZvUHlzZw?oc=5",
+      "summary": "Pharmaceutical Manufacturer Invests $49M In First New Jersey Facility &nbsp;&nbsp; Business Facilities",
+      "pubDate": "2026-12-22T02:29:38.000Z",
+      "collectedAt": "2026-12-24T08:57:16.611Z"
+    },
+    {
+      "id": "regulatory:Mineralys' Baxfendy challenger Lohypto passes FDA bar, bringing 2nd ASI to blood pressure:1797861783000",
+      "category": "regulatory",
+      "categoryLabel": "监管与审批",
+      "title": "Mineralys' Baxfendy challenger Lohypto passes FDA bar, bringing 2nd ASI to blood pressure",
+      "source": "Fierce Pharma",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORUtXNWVscDdac0phZF9WTXVvWE9qaUpKTUdSaks1UGs5MUJIZWYzTjB2cGh4X0JXcjZ2bktPNWFlRVBXclpYWnFWNnZLaXJZX1oxdDhLc3hvV2pVUFg1d2V5bnZoT3kwWDZ3T2E0X19lN0k5dHM5NEYwR0VtOTVSaHJuWTJRWUwtT29Hb0pHLXNBNFhrT1pPWTNFZERJb2NGbjhGYUNaMkU4YWsxUWJoa3prWlFlM2RHMDlhRQ?oc=5",
+      "summary": "Mineralys' Baxfendy challenger Lohypto passes FDA bar, bringing 2nd ASI to blood pressure &nbsp;&nbsp; Fierce Pharma",
+      "pubDate": "2026-12-21T14:03:03.000Z",
+      "collectedAt": "2026-12-24T08:57:16.611Z"
+    },
+    {
+      "id": "china:America’s Drugmakers Can’t Quit China:1797849000000",
+      "category": "china",
+      "categoryLabel": "中国市场",
+      "title": "America’s Drugmakers Can’t Quit China",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOajFkd3dTRlUxUFQzcnZ6SVlRR3NhdFEzYjY5YmM2aDZTM0JxS2hwQTRBUHQ3MlBRN3ZxcmpVSE1zNXpyY1ZCUmVjZXk0T3RGbkRVUmw3MVdpdXJIa0UtNnBzWmh5WGc4eWsxT1EyMXc2aWpTQ3AyQmpUSUFSYm4wVXRWeWk?oc=5",
+      "summary": "America’s Drugmakers Can’t Quit China &nbsp;&nbsp; WSJ",
+      "pubDate": "2026-12-21T10:30:00.000Z",
+      "collectedAt": "2026-12-24T08:57:16.611Z"
+    },
+    {
+      "id": "company-disclosure:陕西康惠制药股份有限公司关于设立全资子公司完成工商注册登记的公告:1796889600000",
+      "category": "company-disclosure",
+      "categoryLabel": "上市公司与年报",
+      "title": "陕西康惠制药股份有限公司关于设立全资子公司完成工商注册登记的公告",
+      "source": "巨潮资讯",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX1YtNGtVZVNndEVqdUMyZDdkYWg1OVlqU2Z5WkJnbFpJMkRodl9SUEpWd1I2aWxHdjR4Y1EzN1NBd3h5Z2N5YWFRUkRSQTZQM0gxQV9OLXVoQ1BPSi1YcV9LN3B1NC1zYzl3SVJsRmNheHVwMUtRb1g0UExOdjNhUWh6d0JpVTBZbDVnUDNVNkl1VnhCU3IzRnBqWEJiNXhES1hvLQ?oc=5",
+      "summary": "陕西康惠制药股份有限公司关于设立全资子公司完成工商注册登记的公告 &nbsp;&nbsp; 巨潮资讯",
+      "pubDate": "2026-12-10T08:00:00.000Z",
+      "collectedAt": "2026-12-24T08:57:16.611Z"
+    },
     {
       "id": "industry:New Investigation Claims Biotech Company May Not Have Brought Dire Wolves Back from Extinction:1798066124000",
       "category": "industry",
