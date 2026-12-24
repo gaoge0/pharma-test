@@ -1,7 +1,51 @@
 {
-  "lastUpdated": "2026-12-23T19:59:30.099Z",
-  "count": 7638,
+  "lastUpdated": "2026-12-24T00:28:05.247Z",
+  "count": 7642,
   "items": [
+    {
+      "id": "industry:New Investigation Claims Biotech Company May Not Have Brought Dire Wolves Back from Extinction:1798066124000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "New Investigation Claims Biotech Company May Not Have Brought Dire Wolves Back from Extinction",
+      "source": "People.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUzJzTTdveUszLXc1MDZJLUg5SmFhRS14dHNiQlJRQXl2XzliOTh1bl8xLUNKZWVNRy1ic0x3S2lhdi1IbnJJSVpuM3lDaFA1MDR0OWNrU3F0N0w4ck5UVEM1UFJKT0VoN2dJeXJwZEU5YUdHUkFCT3lVWmllT0VTUUJ1Z3FlQmFvekU4MWhtM1ZZT0lwY3pWcmRxMnFwMVlzZFdsdTdlYVVlYkZaV1lYam9CRHN1UkV2LTlwNkFfQQ?oc=5",
+      "summary": "New Investigation Claims Biotech Company May Not Have Brought Dire Wolves Back from Extinction &nbsp;&nbsp; People.com",
+      "pubDate": "2026-12-23T22:48:44.000Z",
+      "collectedAt": "2026-12-24T00:28:05.247Z"
+    },
+    {
+      "id": "china:China Pharma Holdings, Inc. Stockholders Approve Amendment No.4 to Incentive Plan and Authorize Reverse Stock Split of Up to 1:50:1798064400000",
+      "category": "china",
+      "categoryLabel": "中国市场",
+      "title": "China Pharma Holdings, Inc. Stockholders Approve Amendment No.4 to Incentive Plan and Authorize Reverse Stock Split of Up to 1:50",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMlExdWNHY3dhZEZyOGQ0VDZYOEIzQjBPWF9XS09XdHlQdG0tQjdvQWZ1RzlzaE9FNUpqbDdDcDUxQTVIaUFDTWJBZ1hEWHZuZXY5LTl5VXZ5TnB2emdGdi1rNV9BLWJub21ncWJhZEVGREdUdDdwb1lsaXlVTldoRUVwM2R0WVFpVHVFVGhBd1daOEx6bXpDS2pGVjNmMjN5cWx6YmFRWm5LSVVuUGtyYmUwV1JvTkQtVUI5MDN3?oc=5",
+      "summary": "China Pharma Holdings, Inc. Stockholders Approve Amendment No.4 to Incentive Plan and Authorize Reverse Stock Split of Up to 1:50 &nbsp;&nbsp; Nasdaq",
+      "pubDate": "2026-12-23T22:20:00.000Z",
+      "collectedAt": "2026-12-24T00:28:05.247Z"
+    },
+    {
+      "id": "deals:Top three Korean biotechs account for over 80% of 2025 licensing deals:1798052400000",
+      "category": "deals",
+      "categoryLabel": "授权与交易",
+      "title": "Top three Korean biotechs account for over 80% of 2025 licensing deals",
+      "source": "더파마뉴스",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmJNbGpCWWZldWNWYUpkVG1VODBBWkl6UXFIRUd5eWlaazM1aDRDcTZNTVBYYmpYOW1tUDVwS0dUM2Z3ZnFDeEo5TWl3WFgyNDFBeG1IMXZjVVp1ZU9hdjAzdTZDWmZkRy1BQjFzaUdUblpxOTRKTXhaWFlrejdpYlpqUQ?oc=5",
+      "summary": "Top three Korean biotechs account for over 80% of 2025 licensing deals &nbsp;&nbsp; 더파마뉴스",
+      "pubDate": "2026-12-23T19:00:00.000Z",
+      "collectedAt": "2026-12-24T00:28:05.247Z"
+    },
+    {
+      "id": "industry:Biotech Stocks I’m Eyeing as We Close Out the Year:1798048800000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Biotech Stocks I’m Eyeing as We Close Out the Year",
+      "source": "RealMoney Pro",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYllTb1ZTQUtfZDVpSmd2XzhiOThDY2NlSEJ6d3NFSVZxWEJqZW1kNlZOcmQzZm9wUWZrdDJpY3lJb1BGZ3puYzNLNk9PMmlBVnNQaE9ZSTdVRVZsZHMtYUFrU2pSQW1KUEVHdGFPcDhEc0VEUzJrRWIwb1hsWXo1emY4dC1obGFWQ3huU3NFcDg?oc=5",
+      "summary": "Biotech Stocks I’m Eyeing as We Close Out the Year &nbsp;&nbsp; RealMoney Pro",
+      "pubDate": "2026-12-23T18:00:00.000Z",
+      "collectedAt": "2026-12-24T00:28:05.247Z"
+    },
     {
       "id": "industry:56 days in Germany, 1,201 in Romania. Can EU pharma reform close the gap?:1798054477000",
       "category": "industry",
