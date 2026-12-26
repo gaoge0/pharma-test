@@ -1,7 +1,95 @@
 {
-  "lastUpdated": "2026-12-25T19:55:41.551Z",
-  "count": 7731,
+  "lastUpdated": "2026-12-26T00:10:14.856Z",
+  "count": 7739,
   "items": [
+    {
+      "id": "industry:Qingdao Vland Biotech INC. Class A Market Cap – SSE:603739:1798230749000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Qingdao Vland Biotech INC. Class A Market Cap – SSE:603739",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4eTVjb29VTGlRa1llX05zMjEtNDdOdzlMQXl1djJLMEFacFM4OGRtQzR6R3VNZGtiamxRdGRsVFhBNThlanlvcUNfakRXZXlCVkFQc3FEdVFRZlFPNmdnajJidUtiWExHLV9abUhWeE13cTNKWlRTWA?oc=5",
+      "summary": "Qingdao Vland Biotech INC. Class A Market Cap – SSE:603739 &nbsp;&nbsp; TradingView",
+      "pubDate": "2026-12-25T20:32:29.000Z",
+      "collectedAt": "2026-12-26T00:10:14.856Z"
+    },
+    {
+      "id": "industry:NKGen Biotech Inc. Market Cap – OTC:NKGN:1798229642000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "NKGen Biotech Inc. Market Cap – OTC:NKGN",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKVjdEalRMREVISU9TSHg5M25SYW43ck5lOXNRSTVyRHNXSzRlWmNDUDBObjExX05HUWtydnVnS20tXzdMOFZLekpHaGlWdFRIZFRQS1dHM3d0Z0I0dWVLYVlfYzZJSC1uZTFxYmMxeXpzTjMzTmc?oc=5",
+      "summary": "NKGen Biotech Inc. Market Cap – OTC:NKGN &nbsp;&nbsp; TradingView",
+      "pubDate": "2026-12-25T20:14:02.000Z",
+      "collectedAt": "2026-12-26T00:10:14.856Z"
+    },
+    {
+      "id": "industry:Heba Farag։ Reflecting on 5 Years in the Pharmaceutical Industry After Pediatric Oncology Practice:1798228069000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Heba Farag։ Reflecting on 5 Years in the Pharmaceutical Industry After Pediatric Oncology Practice",
+      "source": "Oncodaily",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YTVpKRkdxTE5XaHl3NENjZlQ5QVlNVnk3Ul9DRWVhcXJoVmVSaEJhTmVSRUNGVkdGbTF4eTNQWHZrU3BqWlN6X3lBXzhGVmF2Qlh0UjFlRQ?oc=5",
+      "summary": "Heba Farag։ Reflecting on 5 Years in the Pharmaceutical Industry After Pediatric Oncology Practice &nbsp;&nbsp; Oncodaily",
+      "pubDate": "2026-12-25T19:47:49.000Z",
+      "collectedAt": "2026-12-26T00:10:14.856Z"
+    },
+    {
+      "id": "china-policy:国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知:1798074742000",
+      "category": "china-policy",
+      "categoryLabel": "中国政策与审批",
+      "title": "国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知",
+      "source": "国家数据局",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11LUUzVm1aaEFwc3pmeWRWS0JXY194ZkdHOVFFYVlZREhmQ1FUR3NrRnVJaGpqOWE3SkpPM2tRQUtzdDhUSHZmV01qdzl5Yk82Um1PX2Z0U3hXbXkwLTJDa2NINEI1aVduZzBfOW9QT2JtdTdNemZuMTRQdDBzQQ?oc=5",
+      "summary": "国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知 &nbsp;&nbsp; 国家数据局",
+      "pubDate": "2026-12-24T01:12:22.000Z",
+      "collectedAt": "2026-12-26T00:10:14.856Z"
+    },
+    {
+      "id": "china-policy:【北京日报】北京市委全会部署2027年重点任务，要求以首善标准持之以恒推进全面从严治党，奋力谱写中国式现代化的北京新篇章_媒体报道:1797911495000",
+      "category": "china-policy",
+      "categoryLabel": "中国政策与审批",
+      "title": "【北京日报】北京市委全会部署2027年重点任务，要求以首善标准持之以恒推进全面从严治党，奋力谱写中国式现代化的北京新篇章_媒体报道",
+      "source": "北京市科学技术委员会",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3SFZ6TW5mc3RBRjNjLVFISlFhUUdQVVBLaTVtdkFKTG5aOVFJSW9pTDY0NDR2UkpIZkIzSHBBWnhESU9pWmxqV2tQc1UxMmhsM29UV080YmZmM2tQR2w0Y0dscjZMRUtmYjNjd0o1YUZFeDg?oc=5",
+      "summary": "【北京日报】北京市委全会部署2027年重点任务，要求以首善标准持之以恒推进全面从严治党，奋力谱写中国式现代化的北京新篇章_媒体报道 &nbsp;&nbsp; 北京市科学技术委员会",
+      "pubDate": "2026-12-22T03:51:35.000Z",
+      "collectedAt": "2026-12-26T00:10:14.856Z"
+    },
+    {
+      "id": "deals:Fosun Pharma Exercises Global Licensing Option For AriBio's Alzheimer's Drug AR1001:1797848640000",
+      "category": "deals",
+      "categoryLabel": "授权与交易",
+      "title": "Fosun Pharma Exercises Global Licensing Option For AriBio's Alzheimer's Drug AR1001",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT1ZPdTNNMWNMcGlvYWk4RU8taHNHWDZWaW9iQXV4TllHdDlyZnFlRVI0VWV6RmZMbE1UcGFURk50X2dPNkhwck95Zi1WSlg4NGc0eGp3bjVXaF91QUlNZ2JYQzkyWGJKaC1tVWxycVlBaGNMUExKTHZ4dV9uN3RnUlBncVVmQzNXT2FhS01lU1lHdTFOUUxFTVNYOFp6ZS1IUldUcVJZY3U5VVJ4RFE?oc=5",
+      "summary": "Fosun Pharma Exercises Global Licensing Option For AriBio's Alzheimer's Drug AR1001 &nbsp;&nbsp; Nasdaq",
+      "pubDate": "2026-12-21T10:24:00.000Z",
+      "collectedAt": "2026-12-26T00:10:14.856Z"
+    },
+    {
+      "id": "company-disclosure:Mabwell (Shanghai) Bioscience Co., Ltd. 邁威（上海）生物科技股份有限公司海外監管公告:1796630400000",
+      "category": "company-disclosure",
+      "categoryLabel": "上市公司与年报",
+      "title": "Mabwell (Shanghai) Bioscience Co., Ltd. 邁威（上海）生物科技股份有限公司海外監管公告",
+      "source": "HKEXnews",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTkkzMGw0WjdaVHZKbER6R1JiVWhQUDJTdzI4dDJrY0dESnpxT1JSVm1xRTdFeXBaTGQ1ZC1KcFhZRjVGa1U5bGwtemlaZXJjUER6NURZV3RYMFJIT0p5UHVtSkFaaGlXLW9wQ2NTRzBjYm55UUZkaFh6emlOaGxVOUNOOGl0SzRwZ3J4Szc3aVJhWWtyb3c?oc=5",
+      "summary": "Mabwell (Shanghai) Bioscience Co., Ltd. 邁威（上海）生物科技股份有限公司海外監管公告 &nbsp;&nbsp; HKEXnews",
+      "pubDate": "2026-12-07T08:00:00.000Z",
+      "collectedAt": "2026-12-26T00:10:14.856Z"
+    },
+    {
+      "id": "company-disclosure:苏州丰倍生物科技股份有限公司关于变更签字注册会计师的公告:1795680000000",
+      "category": "company-disclosure",
+      "categoryLabel": "上市公司与年报",
+      "title": "苏州丰倍生物科技股份有限公司关于变更签字注册会计师的公告",
+      "source": "上海东方财富证券投资咨询有限公司",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yMkdWOHZKUG93UjJmNG04d3dPckktT0dVVm9QTHZqazQ1eVJPa1YwU04yS3h4RXN2bUtfREcwQS1zX1hhY2w4dm5uWlBORzBfQm5GSlFOZThkOEpmNE41cmZwQWVMS04yelJoTTNnS3Y1Zw?oc=5",
+      "summary": "苏州丰倍生物科技股份有限公司关于变更签字注册会计师的公告 &nbsp;&nbsp; 上海东方财富证券投资咨询有限公司",
+      "pubDate": "2026-11-26T08:00:00.000Z",
+      "collectedAt": "2026-12-26T00:10:14.856Z"
+    },
     {
       "id": "industry:Japan’s Pharmaceutical Industry Unites Against Cyber Threats to Protect Medicine Supply:1798225535000",
       "category": "industry",
