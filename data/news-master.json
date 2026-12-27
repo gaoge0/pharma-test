@@ -1,7 +1,95 @@
 {
-  "lastUpdated": "2026-12-27T18:55:18.120Z",
-  "count": 7805,
+  "lastUpdated": "2026-12-27T23:59:22.899Z",
+  "count": 7813,
   "items": [
+    {
+      "id": "industry:U.S. biotech cAMPfield licenses oral gut disease drug from China’s Salubris:1798404300000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "U.S. biotech cAMPfield licenses oral gut disease drug from China’s Salubris",
+      "source": "더파마뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjMyZV9aN1ZxemZMcHNJeHcwTGt5R1VkSkVERDdjQVRKVkpXaS1WM202ajhackZ4TFh0T1N4c3F5YzRCYU9SWW5STGZwcXJnVC13V1RIUUtJb21TU0pMWnNhc0JGcGxuZ1FFTTljRjA4QW10NEItTjJKWDVVem5QRzhOQUc1S0FOSVJJ?oc=5",
+      "summary": "U.S. biotech cAMPfield licenses oral gut disease drug from China’s Salubris &nbsp;&nbsp; 더파마뉴스",
+      "pubDate": "2026-12-27T20:45:00.000Z",
+      "collectedAt": "2026-12-27T23:59:22.899Z"
+    },
+    {
+      "id": "industry:Kelun-Biotech Secures China’s NMPA Approval for Lunbotinib in Advanced Lung Cancer:1798403175000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Kelun-Biotech Secures China’s NMPA Approval for Lunbotinib in Advanced Lung Cancer",
+      "source": "BioPharma APAC",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2loM2RZaWRfbkJoMWl6a3AtRUNydER5THh0a1VKNzNpWEtKNEpTcGNvVVNZY2JGRGh3Q1NHRnQ5cnFyMDh0Y0ttRHZQY2xIQjA0aHNaTUY2a1ZaNC1wSDQtd282a0tRbFdKRDdyb3BmQVZZdS1qYmdXRGIxTGpZRlBnTmg2QloyU1NfQ0h1Vi04c1c0b0xuYVZVWHBWWnB3akNEYjk2ZWlGMEtEem8zeGhGY1hJbFNQY1psNExvN0JEdG8?oc=5",
+      "summary": "Kelun-Biotech Secures China’s NMPA Approval for Lunbotinib in Advanced Lung Cancer &nbsp;&nbsp; BioPharma APAC",
+      "pubDate": "2026-12-27T20:26:15.000Z",
+      "collectedAt": "2026-12-27T23:59:22.899Z"
+    },
+    {
+      "id": "industry:Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the Next 5 Years:1798401900000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the Next 5 Years",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOHNQN0JUM0oyMTJjZlFHczhpNGNDOGladkRfVDZTajNEUlJZTmM0WlRiN2lXQmJGb3hDVjBxS2o2WnN4el9RYjdvZmk5cDVXbmtkSVNwWUdiSGFvcnYwUFpHYWVmLU00NlVmZlo2cGxjRUI2SWNrMXE5WHNVdXZ3eXpOQTlBQS04SzN3c1FvT1dSY1RLSFUxSTVFb0lFNlhJemxROU11Nks0MVduZ3pMbDdyaU5OOWl0Y0Jr?oc=5",
+      "summary": "Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the Next 5 Years &nbsp;&nbsp; Nasdaq",
+      "pubDate": "2026-12-27T20:05:00.000Z",
+      "collectedAt": "2026-12-27T23:59:22.899Z"
+    },
+    {
+      "id": "industry:Biotech's Winter Premium:1798401751000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Biotech's Winter Premium",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcVQ4Y040enFLWlhYeml4VFl2S1ZvV1BFN1RETkszVzh3ZlQ2dW5JZmFnZjc0NDUtbnhLVWhJMjFyaVp2STE3M3lVeUREd00tSkdNOUgxSWVRekZJeFQ1VW5wZ2Q0Qm1Jd3NTSzl6b3J3UUx6SFJSM1JQSnBiU0pITDVrSlNHMWZPeUE?oc=5",
+      "summary": "Biotech's Winter Premium &nbsp;&nbsp; Quantisnow",
+      "pubDate": "2026-12-27T20:02:31.000Z",
+      "collectedAt": "2026-12-27T23:59:22.899Z"
+    },
+    {
+      "id": "industry:Readers Write: Big Pharma, Paul Peterson, deportation threat:1798399680000",
+      "category": "industry",
+      "categoryLabel": "行业头条",
+      "title": "Readers Write: Big Pharma, Paul Peterson, deportation threat",
+      "source": "Star Tribune",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQckJpT1E1Qmh6NExDeEFiemxQMlcxUEd2Uk5Bbmd1bzBTMzdvRkphMU1MbkRfOEpaSlNKWjJ1VmtZX2MyLUhQOFNwYThUSmlpSHNNRXBxT2toUW9kSW1MZnVJUUJXU2pLOFg4RDl3X3pqTXlCWkdkcUJfVmNNdEFrdzdCT1ZRSlUwc2VWUFQzbHBGYWdRcmQyUlltOA?oc=5",
+      "summary": "Readers Write: Big Pharma, Paul Peterson, deportation threat &nbsp;&nbsp; Star Tribune",
+      "pubDate": "2026-12-27T19:28:00.000Z",
+      "collectedAt": "2026-12-27T23:59:22.899Z"
+    },
+    {
+      "id": "china-policy:高能同步辐射光源通过国家验收——亮度超太阳万亿倍，亚洲首个第四代同步辐射光源面向全球开放:1798101715000",
+      "category": "china-policy",
+      "categoryLabel": "中国政策与审批",
+      "title": "高能同步辐射光源通过国家验收——亮度超太阳万亿倍，亚洲首个第四代同步辐射光源面向全球开放",
+      "source": "北京市发展和改革委员会",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WVnJxTTd2NXVKZVZNeDZUMlViakF1dDV5UGxBd05fYVotUGZlaFkyVWY0Zi1pVGFHSWxkRWQ3Y01NTm5MS3p1Nmp4Qm81Zm9SZ3NPUUNRaEdzLVVOaWNIMzFGSS1aRWJjU2pyS3RNbmJkc1o3STV5N29n?oc=5",
+      "summary": "高能同步辐射光源通过国家验收——亮度超太阳万亿倍，亚洲首个第四代同步辐射光源面向全球开放 &nbsp;&nbsp; 北京市发展和改革委员会",
+      "pubDate": "2026-12-24T08:41:55.000Z",
+      "collectedAt": "2026-12-27T23:59:22.899Z"
+    },
+    {
+      "id": "clinical:Vistagen cuts headcount by 36% in this year's third round of layoffs:1797947286000",
+      "category": "clinical",
+      "categoryLabel": "临床进展",
+      "title": "Vistagen cuts headcount by 36% in this year's third round of layoffs",
+      "source": "Fierce Biotech",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUXZmTkRHMTdMVldFT0VEVk1FdnhLbEJXUmZ0amJJRU8zbFpFX2FvUzN1LXVLZmZRNi15cVYzNVhnbXJ5SzRBai1XZlNzS3dOUms5NGVaLXU0d3RzbTFlbC1EQUQwZG81QVNJeDNmZjlMT2J0WTFvbHR2T0JrdWExOGt6RjJsTndhYjRiZnJjUkR2c28?oc=5",
+      "summary": "Vistagen cuts headcount by 36% in this year's third round of layoffs &nbsp;&nbsp; Fierce Biotech",
+      "pubDate": "2026-12-22T13:48:06.000Z",
+      "collectedAt": "2026-12-27T23:59:22.899Z"
+    },
+    {
+      "id": "clinical:Obesity latecomer AbbVie snags Phase 3 GLP-1/GIP asset with up to $2B China deal:1797866640000",
+      "category": "clinical",
+      "categoryLabel": "临床进展",
+      "title": "Obesity latecomer AbbVie snags Phase 3 GLP-1/GIP asset with up to $2B China deal",
+      "source": "BioSpace",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOemdtWkptSlZCZE9Pc2dOS0VrMklCWGZpUTVibHZ4LTVXVjZDcnRtb1FQYldUdWxPZnJhWk01ODgzQ3p3V3VITTBjSk9vTGxZNzhudzRxbGVSMy1JZFc0MW00VUU5d3BTMEtiamRjZDQxUWJrb2ZBdm0zd3BIc1ZPdmVSaWxCUllpaEdyZ3g2T0Z4WlNEN3BoUjE0M25MaUdFRU45dGxlR2pCWlAzLWJR?oc=5",
+      "summary": "Obesity latecomer AbbVie snags Phase 3 GLP-1/GIP asset with up to $2B China deal &nbsp;&nbsp; BioSpace",
+      "pubDate": "2026-12-21T15:24:00.000Z",
+      "collectedAt": "2026-12-27T23:59:22.899Z"
+    },
     {
       "id": "industry:Egypt’s GennVax, Saudi Avalon Pharma sign MoU to explore vaccine manufacturing localisation:1798394285000",
       "category": "industry",
